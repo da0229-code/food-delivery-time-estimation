@@ -1,0 +1,22 @@
+{
+  "model": "Linear Regression",
+  "abs_error_q90": 6.38623341086668,
+  "ranges": {
+    "preparation_time_min": [
+      5.0,
+      91.5
+    ],
+    "distance_km": [
+      0.5,
+      20.0
+    ],
+    "active_orders_nearby": [
+      1.0,
+      11.0
+    ],
+    "order_hour": [
+      8.0,
+      23.0
+    ]
+  }
+}
